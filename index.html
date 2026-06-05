@@ -16,8 +16,6 @@
     }
     *{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent;}
     body{background:var(--bg);color:var(--text);font-family:'Barlow',sans-serif;min-height:100vh;padding-bottom:90px;}
-
-    /* HEADER */
     .header{background:var(--bg2);border-bottom:3px solid var(--orange);padding:14px 18px 12px;position:sticky;top:0;z-index:100;display:flex;align-items:center;justify-content:space-between;}
     .header-left{display:flex;flex-direction:column;gap:2px;}
     .header-title{font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:22px;letter-spacing:.04em;text-transform:uppercase;line-height:1;}
@@ -30,8 +28,6 @@
     .refresh-btn{width:40px;height:40px;background:var(--bg3);border:1px solid var(--border);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--text2);transition:all .15s;}
     .refresh-btn:active{background:var(--border);color:var(--orange);}
     .refresh-btn.spinning svg{animation:spin .6s linear infinite;}
-
-    /* STATS */
     .stats{display:grid;grid-template-columns:repeat(3,1fr);background:var(--bg3);border-bottom:1px solid var(--border);}
     .stat{padding:10px 0;text-align:center;border-right:1px solid var(--border);}
     .stat:last-child{border-right:none;}
@@ -40,13 +36,9 @@
     .stat-num.done{color:var(--green);}
     .stat-num.blocked{color:var(--yellow);}
     .stat-label{font-size:10px;color:var(--text3);text-transform:uppercase;letter-spacing:.08em;margin-top:2px;}
-
-    /* SECTION */
     .section-head{padding:14px 18px 8px;display:flex;align-items:center;gap:8px;}
     .section-head-label{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--text3);}
     .section-head-line{flex:1;height:1px;background:var(--border);}
-
-    /* TASK CARD */
     .task-list{padding:0 14px;display:flex;flex-direction:column;gap:10px;}
     .task-card{background:var(--bg2);border:1px solid var(--border);border-left:4px solid var(--border);border-radius:6px;overflow:hidden;transition:transform .15s,opacity .4s;}
     .task-card.alta{border-left-color:var(--red);}
@@ -54,10 +46,7 @@
     .task-card.baja{border-left-color:var(--green);}
     .task-card.done-card{border-left-color:var(--border);background:var(--done-bg);opacity:.55;}
     .task-card.completing{transform:scale(.96);opacity:.4;}
-
     .task-main{display:flex;align-items:flex-start;}
-
-    /* CHECK */
     .task-check{flex-shrink:0;width:54px;min-height:68px;display:flex;align-items:center;justify-content:center;cursor:pointer;background:transparent;border:none;border-right:1px solid var(--border);transition:background .15s;}
     .task-check:active{background:rgba(255,107,0,.1);}
     .task-check:disabled{cursor:default;}
@@ -65,13 +54,9 @@
     .task-card.done-card .check-circle{background:var(--green);border-color:var(--green);animation:popIn .35s cubic-bezier(.34,1.56,.64,1);}
     .check-svg{opacity:0;transition:opacity .2s;}
     .task-card.done-card .check-svg{opacity:1;}
-
     @keyframes popIn{0%{transform:scale(0)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
     @keyframes spin{to{transform:rotate(360deg)}}
     @keyframes slideIn{from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}
-    @keyframes checkDraw{from{stroke-dashoffset:30}to{stroke-dashoffset:0}}
-
-    /* TASK BODY */
     .task-body{flex:1;padding:10px 14px 9px;min-width:0;}
     .task-name{font-family:'Barlow Condensed',sans-serif;font-size:19px;font-weight:700;line-height:1.2;color:var(--text);margin-bottom:5px;}
     .task-card.done-card .task-name{color:var(--done-text);text-decoration:line-through;}
@@ -81,21 +66,14 @@
     .meta-chip.hora{color:var(--yellow);background:rgba(255,193,7,.12);}
     .meta-chip.bloq{color:var(--yellow);background:rgba(255,193,7,.12);}
     .task-num{font-family:'Barlow Condensed',sans-serif;font-size:11px;color:var(--text3);letter-spacing:.06em;}
-
-    /* COUNTDOWN */
     .countdown{display:flex;align-items:center;gap:6px;margin-top:5px;padding:5px 8px;background:var(--bg3);border-radius:4px;border-left:3px solid var(--yellow);}
     .countdown.urgent{border-left-color:var(--red);background:rgba(244,67,54,.08);}
     .countdown.ok{border-left-color:var(--green);background:rgba(76,175,80,.08);}
-    .countdown-icon{font-size:13px;}
     .countdown-text{font-family:'Barlow Condensed',sans-serif;font-size:14px;font-weight:700;color:var(--yellow);letter-spacing:.04em;}
     .countdown.urgent .countdown-text{color:var(--red);}
     .countdown.ok .countdown-text{color:var(--green);}
-
-    /* REGRESO */
     .regreso-bar{display:flex;align-items:center;gap:6px;margin-top:5px;padding:5px 8px;background:rgba(33,150,243,.08);border-radius:4px;border-left:3px solid var(--blue);}
     .regreso-text{font-family:'Barlow Condensed',sans-serif;font-size:13px;color:var(--blue);font-weight:700;letter-spacing:.04em;}
-
-    /* ACTIONS */
     .task-actions{display:flex;border-top:1px solid var(--border);}
     .action-btn{flex:1;display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 4px;background:none;border:none;border-right:1px solid var(--border);cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--text2);transition:background .15s,color .15s;}
     .action-btn:last-child{border-right:none;}
@@ -105,8 +83,6 @@
     .action-btn.necesito{color:var(--yellow);}
     .action-btn.necesito:active{background:rgba(255,193,7,.08);}
     .action-btn.ya-fui.active{color:var(--green);background:rgba(76,175,80,.08);}
-
-    /* NOTA AREA */
     .task-nota-area{border-top:1px solid var(--border);max-height:0;overflow:hidden;transition:max-height .25s ease,padding .2s;}
     .task-nota-area.open{max-height:200px;padding:10px 14px 12px;}
     .nota-label{font-size:11px;color:var(--text3);text-transform:uppercase;letter-spacing:.08em;margin-bottom:6px;font-weight:600;}
@@ -114,23 +90,16 @@
     .nota-input:focus{outline:none;border-color:var(--orange);}
     .nota-btn{margin-top:7px;width:100%;background:var(--orange);color:#fff;border:none;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:9px;cursor:pointer;}
     .nota-btn:active{background:var(--orange2);}
-
-    /* NOTIF BANNER */
     .notif-banner{margin:12px 14px 0;padding:11px 14px;background:rgba(33,150,243,.1);border:1px solid rgba(33,150,243,.25);border-radius:6px;display:flex;align-items:center;gap:10px;animation:slideIn .3s ease;}
     .notif-banner-text{font-size:13px;color:var(--blue);flex:1;line-height:1.4;}
     .notif-btn{background:var(--blue);color:#fff;border:none;border-radius:4px;font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:.04em;padding:6px 12px;cursor:pointer;white-space:nowrap;}
-    .notif-btn:active{opacity:.85;}
     .notif-close{background:none;border:none;color:var(--text3);font-size:18px;cursor:pointer;padding:0 0 0 4px;line-height:1;}
-
-    /* EMPTY / LOADING */
     .empty{text-align:center;padding:52px 20px;color:var(--text3);}
     .empty-icon{font-size:48px;margin-bottom:12px;display:block;}
     .empty-title{font-family:'Barlow Condensed',sans-serif;font-size:22px;font-weight:800;text-transform:uppercase;color:var(--green);margin-bottom:4px;}
     .loading{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 20px;gap:14px;}
     .spinner{width:36px;height:36px;border:3px solid var(--border);border-top-color:var(--orange);border-radius:50%;animation:spin .8s linear infinite;}
     .loading-text{font-family:'Barlow Condensed',sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--text3);}
-
-    /* TOAST */
     .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--bg3);border:1px solid var(--border);border-left:4px solid var(--orange);color:var(--text);padding:11px 18px;border-radius:6px;font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:600;letter-spacing:.04em;white-space:nowrap;transition:transform .3s cubic-bezier(.34,1.56,.64,1);z-index:999;box-shadow:0 8px 32px rgba(0,0,0,.4);}
     .toast.show{transform:translateX(-50%) translateY(0);}
     .toast.success{border-left-color:var(--green);}
@@ -170,18 +139,15 @@
 <div class="toast" id="toast"></div>
 
 <script>
-// ─── CONFIG ───────────────────────────────────────────────────
-const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxCoXZE1IHFPmgKitr1xsu-qNI7WKtUJZrZqNh-q62Uk6XtcRJAU5_UavTKVLEoytYR/exec';
-const JORNADA_FIN_SEMANA = 18; // 18:00 lunes-viernes
-const JORNADA_FIN_SABADO = 14; // 14:00 sábados
-// ─────────────────────────────────────────────────────────────
+const APPS_SCRIPT_URL = 'TU_APPS_SCRIPT_URL_AQUI';
+const JORNADA_FIN_SEMANA = 18;
+const JORNADA_FIN_SABADO = 14;
 
 let tareas = [];
 let countdownInterval = null;
-let yaFuiTimes = {}; // { num: Date }
-let notifPermiso = false;
+let yaFuiTimes = {};
+let tareasAntes = new Set();
 
-// ── FECHA HEADER ──────────────────────────────────────────────
 (function(){
   const now = new Date();
   const meses = ['Ene','Feb','Mar','Abr','May','Jun','Jul','Ago','Sep','Oct','Nov','Dic'];
@@ -189,7 +155,6 @@ let notifPermiso = false;
   document.getElementById('hdr-month').textContent = meses[now.getMonth()];
 })();
 
-// ── TOAST ─────────────────────────────────────────────────────
 function showToast(msg, type=''){
   const t = document.getElementById('toast');
   t.textContent = msg;
@@ -198,13 +163,13 @@ function showToast(msg, type=''){
   setTimeout(() => t.classList.remove('show'), 3000);
 }
 
-// ── NOTIFICACIONES PUSH ───────────────────────────────────────
 function mostrarBannerNotif(){
-  if(notifPermiso || Notification.permission === 'granted') return;
+  if(typeof Notification === 'undefined') return;
+  if(Notification.permission === 'granted' || Notification.permission === 'denied') return;
   const cont = document.getElementById('notif-container');
   cont.innerHTML = `
     <div class="notif-banner" id="notif-banner">
-      <div class="notif-banner-text">🔔 Activa notificaciones para que te avise cuando llegue una tarea nueva</div>
+      <div class="notif-banner-text">🔔 Activa notificaciones para avisos de tareas nuevas</div>
       <button class="notif-btn" onclick="pedirPermiso()">Activar</button>
       <button class="notif-close" onclick="cerrarBanner()">×</button>
     </div>`;
@@ -219,23 +184,20 @@ async function pedirPermiso(){
   const perm = await Notification.requestPermission();
   cerrarBanner();
   if(perm === 'granted'){
-    notifPermiso = true;
     showToast('🔔 Notificaciones activadas', 'success');
-    new Notification('Mis Tareas', { body: 'Listo, te avisaré cuando llegue una tarea nueva.', icon: '' });
+    new Notification('Mis Tareas', { body: 'Te avisaré cuando llegue una tarea nueva.' });
   }
 }
 
-function notificarTareaNueva(tarea){
-  if(Notification.permission === 'granted'){
-    new Notification('📋 Tarea nueva — Javier', {
-      body: '#' + tarea.num + ': ' + tarea.tarea + '\nPide: ' + tarea.quien,
-      tag: 'tarea-' + tarea.num
+function notificarTareaNueva(t){
+  if(typeof Notification !== 'undefined' && Notification.permission === 'granted'){
+    new Notification('Tarea nueva — Javier', {
+      body: '#' + t.num + ': ' + t.tarea + '\nPide: ' + t.quien,
+      tag: 'tarea-' + t.num
     });
   }
 }
 
-// Detectar tareas nuevas vs anterior carga
-let tareasAntes = new Set();
 function detectarNuevas(nuevas){
   nuevas.filter(t => t.status === 'Pendiente').forEach(t => {
     if(!tareasAntes.has(t.num)) notificarTareaNueva(t);
@@ -243,7 +205,6 @@ function detectarNuevas(nuevas){
   tareasAntes = new Set(nuevas.map(t => t.num));
 }
 
-// ── CARGAR TAREAS ─────────────────────────────────────────────
 async function loadTareas(){
   const btn = document.getElementById('refresh-btn');
   btn.classList.add('spinning');
@@ -251,7 +212,7 @@ async function loadTareas(){
     document.getElementById('app').innerHTML = '<div class="loading"><div class="spinner"></div><div class="loading-text">Cargando tareas...</div></div>';
   }
   try {
-    const res = await fetch(APPS_SCRIPT_URL + '?action=getTareas&t=' + Date.now());
+    const res = await fetch(APPS_SCRIPT_URL + '?action=getTareas&t=' + Date.now(), { redirect: 'follow' });
     const data = await res.json();
     detectarNuevas(data.tareas || []);
     tareas = data.tareas || [];
@@ -267,10 +228,8 @@ async function loadTareas(){
   }
 }
 
-// ── RENDER ────────────────────────────────────────────────────
 function renderTareas(){
   if(countdownInterval) clearInterval(countdownInterval);
-
   const orden = {'Alta':1,'Media':2,'Baja':3};
   const pendientes = tareas.filter(t => t.status==='Pendiente'||t.status==='Bloqueado')
     .sort((a,b) => (orden[a.prioridad]||9)-(orden[b.prioridad]||9));
@@ -280,9 +239,8 @@ function renderTareas(){
   document.getElementById('stat-done').textContent = hechas.length;
   document.getElementById('stat-bloc').textContent = pendientes.filter(t=>t.status==='Bloqueado').length;
 
-  // Badge en título
   const pend = pendientes.filter(t=>t.status==='Pendiente').length;
-  document.getElementById('page-title').textContent = pend > 0 ? `(${pend}) Mis Tareas` : 'Mis Tareas — Javier';
+  document.getElementById('page-title').textContent = pend > 0 ? '('+pend+') Mis Tareas' : 'Mis Tareas — Javier';
 
   const hoy = new Date().toLocaleDateString('es-MX',{weekday:'long',day:'numeric',month:'long'});
   document.getElementById('header-sub').textContent = hoy.charAt(0).toUpperCase()+hoy.slice(1);
@@ -293,100 +251,69 @@ function renderTareas(){
     document.getElementById('app').innerHTML = html;
     return;
   }
-
   if(pendientes.length > 0){
     html += '<div class="section-head"><span class="section-head-label">Por hacer</span><div class="section-head-line"></div></div>';
     html += '<div class="task-list">';
-    pendientes.forEach(t => html += renderCard(t, false));
+    pendientes.forEach(t => { html += renderCard(t, false); });
     html += '</div>';
   }
   if(hechas.length > 0){
     html += '<div class="section-head" style="margin-top:18px;"><span class="section-head-label">Completadas</span><div class="section-head-line"></div></div>';
     html += '<div class="task-list">';
-    hechas.forEach(t => html += renderCard(t, true));
+    hechas.forEach(t => { html += renderCard(t, true); });
     html += '</div>';
   }
-
   document.getElementById('app').innerHTML = html;
-
-  // Iniciar countdowns
   countdownInterval = setInterval(actualizarCountdowns, 1000);
   actualizarCountdowns();
 }
 
-// ── CARD ──────────────────────────────────────────────────────
 function renderCard(t, done){
   const pc = (t.prioridad||'').toLowerCase();
   const esBloq = t.status === 'Bloqueado';
-  const horaChip = t.horaLimite ? `<span class="meta-chip hora">⏰ ${t.horaLimite}</span>` : '';
-  const bloqChip = esBloq ? `<span class="meta-chip bloq">⚠️ Bloqueada</span>` : '';
-  const notaActual = t.notas ? `<div style="font-size:13px;color:var(--text2);margin-top:4px;font-style:italic;">"${t.notas}"</div>` : '';
+  const horaChip = t.horaLimite ? '<span class="meta-chip hora">⏰ '+t.horaLimite+'</span>' : '';
+  const bloqChip = esBloq ? '<span class="meta-chip bloq">⚠️ Bloqueada</span>' : '';
+  const notaActual = t.notas ? '<div style="font-size:13px;color:var(--text2);margin-top:4px;font-style:italic;">"'+t.notas+'"</div>' : '';
   const yaFuiActivo = yaFuiTimes[t.num] ? ' active' : '';
   const yaFuiLabel = yaFuiTimes[t.num] ? '📍 En camino' : '🚶 Ya fui';
+  const countdownEl = (!done && t.horaLimite) ? '<div class="countdown" id="cd-'+t.num+'"><span class="countdown-text">calculando...</span></div>' : '';
+  const regresoEl = (!done && yaFuiTimes[t.num]) ? '<div class="regreso-bar"><span style="font-size:13px;">🔵</span><span class="regreso-text" id="regreso-text-'+t.num+'">Calculando...</span></div>' : '';
 
-  const countdownEl = (!done && t.horaLimite) ? `<div class="countdown" id="cd-${t.num}"><span class="countdown-icon">⏱</span><span class="countdown-text">calculando...</span></div>` : '';
-  const regresoEl = (!done && yaFuiTimes[t.num]) ? `<div class="regreso-bar" id="reg-${t.num}"><span style="font-size:13px;">🔵</span><span class="regreso-text" id="regreso-text-${t.num}">Saliste a las ${yaFuiTimes[t.num].toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})}</span></div>` : '';
-
-  return `
-  <div class="task-card ${done?'done-card':pc}" id="card-${t.num}" style="animation:slideIn .25s ease;">
-    <div class="task-main">
-      <button class="task-check" onclick="marcarListo('${t.num}')" ${done?'disabled':''}>
-        <div class="check-circle">
-          <svg class="check-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="30" stroke-dashoffset="${done?0:30}" style="transition:stroke-dashoffset .3s ease .1s">
-            <polyline points="20 6 9 17 4 12"/>
-          </svg>
-        </div>
-      </button>
-      <div class="task-body">
-        <div class="task-name">${t.tarea}</div>
-        <div class="task-meta">
-          <span class="meta-chip quien">${t.quien}</span>
-          <span class="meta-chip">${t.tipo}</span>
-          <span class="meta-chip">${t.prioridad}</span>
-          ${horaChip}${bloqChip}
-        </div>
-        ${notaActual}
-        ${countdownEl}
-        ${regresoEl}
-        <div class="task-num" style="margin-top:4px;">TAREA #${t.num}</div>
-      </div>
-    </div>
-    ${!done ? `
-    <div class="task-actions">
-      <button class="action-btn ya-fui${yaFuiActivo}" onclick="yaFui('${t.num}')">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
-        ${yaFuiLabel}
-      </button>
-      <button class="action-btn necesito" onclick="toggleNota('${t.num}')">
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
-        Necesito algo
-      </button>
-    </div>
-    <div class="task-nota-area" id="nota-${t.num}">
-      <div class="nota-label">¿Qué necesitas?</div>
-      <textarea class="nota-input" id="nota-input-${t.num}" placeholder="Escribe aquí lo que necesitas...">${t.notas||''}</textarea>
-      <button class="nota-btn" onclick="guardarNota('${t.num}')">Guardar y avisar a Isaac</button>
-    </div>` : ''}
-  </div>`;
+  return '<div class="task-card '+(done?'done-card':pc)+'" id="card-'+t.num+'" style="animation:slideIn .25s ease;">'
+    +'<div class="task-main">'
+    +'<button class="task-check" onclick="marcarListo(\''+t.num+'\')" '+(done?'disabled':'')+'>'
+    +'<div class="check-circle">'
+    +'<svg class="check-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">'
+    +'<polyline points="20 6 9 17 4 12"/></svg></div></button>'
+    +'<div class="task-body">'
+    +'<div class="task-name">'+t.tarea+'</div>'
+    +'<div class="task-meta"><span class="meta-chip quien">'+t.quien+'</span><span class="meta-chip">'+t.tipo+'</span><span class="meta-chip">'+t.prioridad+'</span>'+horaChip+bloqChip+'</div>'
+    +notaActual+countdownEl+regresoEl
+    +'<div class="task-num" style="margin-top:4px;">TAREA #'+t.num+'</div>'
+    +'</div></div>'
+    +(!done
+      ? '<div class="task-actions">'
+        +'<button class="action-btn ya-fui'+yaFuiActivo+'" onclick="yaFui(\''+t.num+'\')">'+yaFuiLabel+'</button>'
+        +'<button class="action-btn necesito" onclick="toggleNota(\''+t.num+'\')">⚠️ Necesito algo</button>'
+        +'</div>'
+        +'<div class="task-nota-area" id="nota-'+t.num+'">'
+        +'<div class="nota-label">¿Qué necesitas?</div>'
+        +'<textarea class="nota-input" id="nota-input-'+t.num+'" placeholder="Escribe aquí lo que necesitas...">'+( t.notas||'')+'</textarea>'
+        +'<button class="nota-btn" onclick="guardarNota(\''+t.num+'\')">Guardar y avisar a Isaac</button>'
+        +'</div>'
+      : '')
+    +'</div>';
 }
 
-// ── COUNTDOWN ─────────────────────────────────────────────────
 function actualizarCountdowns(){
   const ahora = new Date();
-  const dia = ahora.getDay();
-  const esSab = dia === 6;
-  const finHora = esSab ? JORNADA_FIN_SABADO : JORNADA_FIN_SEMANA;
-  const finJornada = new Date(ahora);
-  finJornada.setHours(finHora, 0, 0, 0);
-
   tareas.filter(t => t.status==='Pendiente' && t.horaLimite).forEach(t => {
-    const el = document.getElementById('cd-' + t.num);
+    const el = document.getElementById('cd-'+t.num);
     if(!el) return;
     const [hh,mm] = t.horaLimite.split(':').map(Number);
     const limite = new Date(ahora);
-    limite.setHours(hh, mm, 0, 0);
+    limite.setHours(hh,mm,0,0);
     const diff = limite - ahora;
-
     if(diff <= 0){
       el.className = 'countdown urgent';
       el.querySelector('.countdown-text').textContent = '¡Tiempo agotado!';
@@ -395,96 +322,75 @@ function actualizarCountdowns(){
     const h = Math.floor(diff/3600000);
     const m = Math.floor((diff%3600000)/60000);
     const s = Math.floor((diff%60000)/1000);
-    const txt = h > 0 ? `${h}h ${m}m para entregar` : m > 0 ? `${m}m ${s}s para entregar` : `${s}s para entregar`;
-    el.className = 'countdown ' + (diff < 1800000 ? 'urgent' : diff < 3600000 ? '' : 'ok');
+    const txt = h > 0 ? h+'h '+m+'m para entregar' : m > 0 ? m+'m '+s+'s para entregar' : s+'s para entregar';
+    el.className = 'countdown '+(diff<1800000?'urgent':diff<3600000?'':'ok');
     el.querySelector('.countdown-text').textContent = txt;
   });
-
-  // Hora estimada de regreso (45 min después de Ya fui)
   Object.keys(yaFuiTimes).forEach(num => {
-    const regresoEl = document.getElementById('regreso-text-' + num);
-    if(!regresoEl) return;
+    const el = document.getElementById('regreso-text-'+num);
+    if(!el) return;
     const salio = yaFuiTimes[num];
-    const regreso = new Date(salio.getTime() + 45*60000);
-    const diffReg = regreso - ahora;
-    if(diffReg > 0){
-      const mr = Math.floor(diffReg/60000);
-      const sr = Math.floor((diffReg%60000)/1000);
-      regresoEl.textContent = `Regreso estimado: ${regreso.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})} (en ${mr}m ${sr}s)`;
+    const regreso = new Date(salio.getTime()+45*60000);
+    const diffR = regreso - ahora;
+    if(diffR > 0){
+      const mr = Math.floor(diffR/60000);
+      const sr = Math.floor((diffR%60000)/1000);
+      el.textContent = 'Regreso estimado: '+regreso.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})+' (en '+mr+'m '+sr+'s)';
     } else {
-      regresoEl.textContent = `Ya deberías estar de regreso — saliste a las ${salio.toLocaleTimeString('es-MX',{hour:'2-digit',minute:'2-digit'})}`;
+      el.textContent = 'Ya deberías estar de regreso';
     }
   });
 }
 
-// ── YA FUI ────────────────────────────────────────────────────
 function yaFui(num){
-  if(yaFuiTimes[num]){
-    // Ya estaba activo — cancelar
-    delete yaFuiTimes[num];
-    showToast('Regreso cancelado', '');
-  } else {
-    yaFuiTimes[num] = new Date();
-    showToast('🚶 Registrado — regreso estimado en 45 min', 'info');
-  }
+  if(yaFuiTimes[num]){ delete yaFuiTimes[num]; showToast('Regreso cancelado',''); }
+  else { yaFuiTimes[num] = new Date(); showToast('🚶 Registrado — regreso estimado en 45 min','info'); }
   renderTareas();
 }
 
-// ── MARCAR LISTO ──────────────────────────────────────────────
 async function marcarListo(num){
-  const card = document.getElementById('card-' + num);
+  const card = document.getElementById('card-'+num);
   card.classList.add('completing');
   try {
-    const res = await fetch(APPS_SCRIPT_URL, {
-      method:'POST',
-      body: JSON.stringify({action:'marcarListo', num: num})
-    });
+    const url = APPS_SCRIPT_URL+'?action=marcarListo&num='+encodeURIComponent(num)+'&t='+Date.now();
+    const res = await fetch(url, { redirect:'follow' });
     const data = await res.json();
     if(data.ok){
       delete yaFuiTimes[num];
-      showToast('✅ Tarea #' + num + ' completada', 'success');
+      showToast('✅ Tarea #'+num+' completada','success');
       await loadTareas();
     } else {
       card.classList.remove('completing');
-      showToast('Error al guardar', 'error');
+      showToast('Error al guardar','error');
     }
   } catch(e){
     card.classList.remove('completing');
-    showToast('Sin conexión', 'error');
+    showToast('Sin conexión','error');
   }
 }
 
-// ── NOTA ──────────────────────────────────────────────────────
 function toggleNota(num){
-  const area = document.getElementById('nota-' + num);
+  const area = document.getElementById('nota-'+num);
   area.classList.toggle('open');
-  if(area.classList.contains('open'))
-    setTimeout(() => document.getElementById('nota-input-' + num).focus(), 250);
+  if(area.classList.contains('open')) setTimeout(()=>document.getElementById('nota-input-'+num).focus(),250);
 }
 
 async function guardarNota(num){
-  const nota = document.getElementById('nota-input-' + num).value.trim();
+  const nota = document.getElementById('nota-input-'+num).value.trim();
   if(!nota){ showToast('Escribe qué necesitas primero',''); return; }
   try {
-    const res = await fetch(APPS_SCRIPT_URL, {
-      method:'POST',
-      body: JSON.stringify({action:'necesitaAlgo', num: num, nota: nota})
-    });
+    const url = APPS_SCRIPT_URL+'?action=necesitaAlgo&num='+encodeURIComponent(num)+'&nota='+encodeURIComponent(nota)+'&t='+Date.now();
+    const res = await fetch(url, { redirect:'follow' });
     const data = await res.json();
     if(data.ok){
-      showToast('⚠️ Isaac fue notificado', 'success');
-      document.getElementById('nota-' + num).classList.remove('open');
+      showToast('⚠️ Isaac fue notificado','success');
+      document.getElementById('nota-'+num).classList.remove('open');
       await loadTareas();
-    } else {
-      showToast('Error al guardar', 'error');
-    }
-  } catch(e){ showToast('Sin conexión', 'error'); }
+    } else { showToast('Error al guardar','error'); }
+  } catch(e){ showToast('Sin conexión','error'); }
 }
 
-// ── AUTO REFRESH cada 2 min ───────────────────────────────────
 setInterval(loadTareas, 120000);
-
-// ── ARRANCAR ──────────────────────────────────────────────────
 loadTareas();
 </script>
 </body>
